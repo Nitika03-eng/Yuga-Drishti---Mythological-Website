@@ -1,0 +1,151 @@
+/* NAVBAR CONTAINER */
+.navbar {
+  width: 100%;
+  height: 70px;
+  background: #0a030f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;       /* Reduced padding so it never overflows */
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LEFT SIDE (ICON + LOGO TEXT) */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ICON */
+.nav-icon {
+  width: 30px;
+  height: 30px;
+}
+
+/* LOGO TEXT */
+.nav-logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  background: linear-gradient(90deg, #ffc400, #ff7bff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin-right: 10px;
+}
+
+.nav-links a {
+  color: #e7e7e7;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s ease-in-out;
+  padding: 5px 8px;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+  text-shadow: 0 0 8px rgba(255, 204, 0, 0.5);
+}
+
+/* 🔥 Responsive Fix for Smaller Screens */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+}
+/* Add these styles to your existing Navbar.css */
+
+.nav-links {
+    /* Ensure the list is flexible to align user avatar */
+    display: flex; 
+    align-items: center; /* Vertically center links and avatar */
+}
+
+/* Styles for auth links (when logged out) */
+.auth-link {
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.auth-link.signin {
+    color: #ffcc00;
+    border: 1px solid #ffcc00;
+}
+
+.auth-link.signup {
+    background-color: #ffcc00;
+    color: #0e0b17;
+}
+
+/* Styles for logged-in user avatar and sign-out button */
+/* Add/Replace these styles in your existing Navbar.css */
+
+/* ... existing styles for .navbar, .nav-left, .nav-links ... */
+
+/* Styles for logged-in user avatar and sign-out button */
+.user-profile {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.user-avatar {
+    /* Use the fixed dimensions set in the previous response */
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #ffcc00;
+    cursor: pointer;
+    margin-right: 15px; /* Added spacing between avatar and sign-out button */
+}
+
+.signout-btn {
+    background: none;
+    border: 1px solid #c93b3b;
+    color: #c93b3b;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.signout-btn:hover {
+    background-color: #c93b3b;
+    color: #fff;
+}
+
+/* Styles for the SINGLE "Login" button (when logged out) */
+.auth-link.login-btn {
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-left: 10px;
+    background-color: #ffcc00; /* Primary color */
+    color: #0e0b17; /* Dark text on button */
+    text-decoration: none;
+}

@@ -1,0 +1,62 @@
+.experience-container {
+  background: #0d0d0d;
+  color: white;
+  min-height: 100vh;
+  padding: 40px 70px;
+}
+
+.experience-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #ffb700;
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px rgba(255, 183, 0, 0.3);
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.experience-card {
+  background: #2d1f3d;
+  padding: 25px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  border-color: #ffb700;
+}
+
+.icon {
+  font-size: 32px;
+  background: #48275e;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.experience-card h2 {
+  font-size: 22px;
+  color: #ffb700;
+  margin-bottom: 10px;
+}
+
+.experience-card p {
+  font-size: 15px;
+  color: #e5d7ff;
+  line-height: 1.4;
+}
+
+/* Premium highlighted card */
+.premium {
+  border: 2px solid #ffb700;
+  background: linear-gradient(135deg, #2d1f3d, #000);
+}

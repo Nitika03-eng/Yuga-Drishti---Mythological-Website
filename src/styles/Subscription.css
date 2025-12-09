@@ -1,0 +1,165 @@
+.subscription-page {
+  background: #000;
+  min-height: 100vh;
+  padding-bottom: 80px;
+  color: white;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  padding: 20px 40px;
+}
+
+.back-btn a {
+  color: #ffcc00;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+/* HEADER */
+.premium-header {
+  padding: 0px 40px;
+  margin-top: 10px;
+}
+
+.premium-header h1 {
+  font-size: 70px;
+  font-weight: 700;
+  color: #ffcc00;
+}
+
+.premium-header p {
+  font-size: 22px;
+  margin-top: -10px;
+  color: #ccc;
+}
+
+/* PLANS SECTION */
+.plans-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  width: 330px;
+  background: #221435;
+  border: 2px solid #4b3366;
+  border-radius: 18px;
+  padding: 25px;
+  color: white;
+  position: relative;
+}
+
+.plan-card h2 {
+  font-size: 28px;
+  color: #ffcc00;
+}
+
+.plan-subtitle {
+  margin-top: -8px;
+  color: #bbb;
+}
+
+.price {
+  font-size: 35px;
+  margin: 15px 0;
+}
+
+.price span {
+  font-size: 16px;
+  color: #aaa;
+}
+
+/* BUTTONS */
+.btn-outline {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #ffcc00;
+  background: transparent;
+  color: #ffcc00;
+  margin: 15px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-filled {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: #ffcc00;
+  border: none;
+  color: #000;
+  margin: 15px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* FEATURE LIST */
+.features-list {
+  list-style: none;
+  margin-top: 20px;
+  padding-left: 0;
+}
+
+.features-list li {
+  padding: 6px 0;
+  color: #ddd;
+}
+
+/* POPULAR PLAN */
+.popular {
+  border: 3px solid #ffcc00;
+}
+
+.popular-tag {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: #ffcc00;
+  color: black;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* WHAT YOU GET SECTION */
+.section-title {
+  font-size: 45px;
+  text-align: center;
+  margin-top: 60px;
+  color: #ffcc00;
+}
+
+/* GRID INFO CARDS */
+.premium-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.premium-box {
+  background: #221435;
+  border-radius: 20px;
+  padding: 25px;
+  border: 2px solid #4b3366;
+}
+
+.premium-box h3 {
+  font-size: 25px;
+  color: #ffcc00;
+}
+
+.premium-box p {
+  color: #ccc;
+  margin-top: 5px;
+}
+
+.emoji {
+  font-size: 40px;
+}

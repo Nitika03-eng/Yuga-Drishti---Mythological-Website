@@ -1,0 +1,117 @@
+/* Main Container */
+.faq-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: white;
+  text-align: center;
+  padding-top: 150px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.faq-header {
+  animation: fadeInUp 1.2s ease;
+}
+
+.faq-title {
+  font-size: 60px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #d629ff, #ff7c50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowPulse 3s infinite ease-in-out;
+}
+
+.faq-subtitle {
+  margin-top: 12px;
+  font-size: 20px;
+  color: #cccccc;
+  opacity: 0.85;
+}
+
+/* FAQ List */
+.faq-list {
+  width: 70%;
+  margin: 60px auto;
+  animation: fadeIn 1.5s ease;
+}
+
+/* FAQ Item */
+.faq-item {
+  background: #111111;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  padding: 18px 22px;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s ease;
+}
+
+.faq-item:hover {
+  border: 1px solid #ffb700;
+  box-shadow: 0 0 12px rgba(255,183,0,0.3);
+}
+
+/* FAQ Question */
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-question h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffb700;
+}
+
+.faq-icon {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffb700;
+  transition: 0.3s ease;
+}
+
+/* FAQ Answer */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.faq-answer.open {
+  max-height: 300px;
+  opacity: 1;
+  margin-top: 12px;
+}
+
+.faq-answer p {
+  color: #dddddd;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Shared Animations */
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 10px rgba(255, 0, 150, 0.4); }
+  50% { text-shadow: 0 0 25px rgba(255, 150, 50, 0.7); }
+  100% { text-shadow: 0 0 10px rgba(255, 0, 150, 0.4); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

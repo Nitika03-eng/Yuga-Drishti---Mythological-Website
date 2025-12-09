@@ -1,0 +1,109 @@
+/* Main container */
+.home-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: white;
+  text-align: center;
+  padding-top: 120px;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-section {
+  margin-top: 30px;
+  animation: fadeInUp 1.4s ease;
+}
+
+/* Gradient Title */
+.hero-title {
+  font-size: 64px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #d629ff, #ff7c50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowPulse 3s infinite ease-in-out;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #cccccc;
+  opacity: 0.9;
+}
+
+/* Buttons Container */
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: nowrap; /* force both in one line */
+}
+
+/* UNIVERSAL BUTTON STYLE */
+.hero-btn {
+  width: 230px;            /* same width */
+  height: 55px;            /* same height */
+  background-color: #ffc400;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+/* Hover Effect */
+.hero-btn:hover {
+  background-color: #ffde59;
+  transform: scale(1.08);
+  box-shadow: 0 0 18px rgba(255, 204, 0, 0.55);
+}
+
+/* Stars Section */
+.stars {
+  margin-top: 40px;
+  font-size: 28px;
+  color: #ffc400;
+  letter-spacing: 15px;
+  animation: fadeIn 2s ease;
+}
+
+/* Title Below Sections */
+.section-title {
+  margin-top: 180px;
+  font-size: 42px;
+  font-weight: 700;
+  color: #ffb700;
+}
+
+/* Animations */
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 10px rgba(255, 0, 150, 0.4); }
+  50% { text-shadow: 0 0 25px rgba(255, 150, 50, 0.7); }
+  100% { text-shadow: 0 0 10px rgba(255, 0, 150, 0.4); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
